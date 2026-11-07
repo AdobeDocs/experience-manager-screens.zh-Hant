@@ -82,7 +82,7 @@ ht-degree: 0%
 
 ### 專案考量
 
->[!VIDEO](https://video.tv.adobe.com/v/28383)
+>[!VIDEO](https://video.tv.adobe.com/v/3507270?captions=chi_hant)
 
 *瞭解如何解決硬體、軟體和連線問題。 探索現場支援的成本估算與架構。*
 

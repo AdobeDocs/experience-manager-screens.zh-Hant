@@ -111,7 +111,7 @@ I/O會根據感應到的受眾鄰近度來推動有條件的內容播放。 例�
 
 ### 限定範圍專案的考量
 
->[!VIDEO](https://video.tv.adobe.com/v/28380)
+>[!VIDEO](https://video.tv.adobe.com/v/3507227?captions=chi_hant)
 
 *瞭解內容策略、I/O層、資產型別和對象細分。 閱讀日間元件、業務營運需求及網站整備考量事項。*
 
