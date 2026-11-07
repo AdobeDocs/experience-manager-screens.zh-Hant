@@ -586,7 +586,7 @@ public class MyCustomHandler extends AbstractResourceHandler {
 
 以下影片說明完成的元件，以及如何將其新增到序列頻道。 該管道隨後會新增至位置顯示，並最終指派給Screens播放器。
 
->[!VIDEO](https://video.tv.adobe.com/v/22385?quaity=9)
+>[!VIDEO](https://video.tv.adobe.com/v/3507031?captions=chi_hant&quaity=9)
 
 ## 自訂元件嵌入其他頁面或片段的其他考量事項 {#additional-considerations}
 
