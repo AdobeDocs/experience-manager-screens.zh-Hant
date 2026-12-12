@@ -67,7 +67,7 @@ ht-degree: 0%
 
 ## 使用Data Triggers製作概述 {#author-targeting}
 
->[!VIDEO](https://video.tv.adobe.com/v/31921)
+>[!VIDEO](https://video.tv.adobe.com/v/3509818?captions=chi_hant)
 
 ## 在AEM Screens頻道中啟用鎖定目標 {#enabling-targeting}
 
